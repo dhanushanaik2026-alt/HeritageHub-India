@@ -14,10 +14,14 @@ const rateLimit = require("express-rate-limit");
 const multer = require("multer");
 
 const app = express();
+app.set("trust proxy", 1);
 if (!process.env.DATABASE_URL) {
     throw new Error("DATABASE_URL is missing. Create a .env file in the project root using .env.example.");
 }
-const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+const pool = new Pool({
+    connectionString: process.env.DATABASE_URL,
+    ssl: { rejectUnauthorized: false }
+});
 pool.on("error", error => console.error("PostgreSQL connection error:", error.message));
 const PORT = process.env.PORT || 3000;
 
