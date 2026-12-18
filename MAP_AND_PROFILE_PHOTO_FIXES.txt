@@ -1,0 +1,18 @@
+HERITAGEHUB INDIA - MAP AND PROFILE PHOTO FIXES
+
+1. The interactive India map uses MapLibre GL JS with the OpenFreeMap Liberty style and OpenStreetMap map data. It requires no API key and includes surrounding countries, seas, geographical labels, navigation controls and bottom-right map attribution.
+2. The local `assets/india-states.geojson` asset contains all 28 states and 8 Union Territories from the geoBoundaries/DataMeet India ADM1 boundary dataset (source: https://projects.datameet.org/maps/states/). DataMeet India boundary data is licensed under CC BY 2.5 IN; the map attribution includes this credit.
+3. State and Union Territory boundaries are individually clickable. Selecting one highlights it and opens the existing heritage collection filtered to that region. The collection dataset itself currently represents the 28 states.
+4. Map labels use the English-friendly Liberty map style. Labels can vary slightly based on source map data.
+5. Profile picture is shown in the user dashboard header and My Profile preview.
+6. The /api/auth/me endpoint refreshes the signed-in user's profile fields from PostgreSQL so an uploaded photo is not lost due to stale session data.
+7. Existing PostgreSQL database and uploaded images are preserved in this project archive where present. Keep your own .env file and uploads folder when moving to a new copy.
+
+RUN
+- Copy your existing .env file into this project root (do not share it publicly).
+- Run npm install
+- Run npm start
+- Open http://localhost:3000
+- Hard refresh the browser with Ctrl+Shift+R
+
+If you already uploaded a profile picture in the old project, copy its matching file(s) from the old uploads folder into this project's uploads folder. Do not delete your existing database.

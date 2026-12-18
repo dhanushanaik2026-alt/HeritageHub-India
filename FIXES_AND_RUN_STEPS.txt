@@ -1,0 +1,45 @@
+HERITAGEHUB INDIA - UPDATED FIXED BUILD
+
+IMPORTANT
+- This build keeps your existing database records. The migration first renames common old column names (such as id -> state_id) and adds missing columns without dropping tables.
+- Do not delete your PostgreSQL database or the uploads folder.
+- Do not share your .env file or PostgreSQL password.
+
+WINDOWS / POWERSHELL SETUP
+1. Extract this ZIP.
+2. Open the extracted folder named HeritageHub_India_Fixed in VS Code (the folder that contains package.json).
+3. In the VS Code terminal, create your .env file:
+   Copy-Item .env.example .env
+4. Open .env and set DATABASE_URL to match your PostgreSQL setup.
+   Example for PostgreSQL on port 5433:
+   DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@localhost:5433/heritagehub
+   If your server uses port 5432, replace 5433 with 5432.
+   If the password contains @, encode it as %40 in the URL.
+   Set SESSION_SECRET to a long random value.
+   Set ADMIN_EMAIL, ADMIN_PASSWORD and ADMIN_NAME to the admin account you want.
+5. Install packages:
+   npm install
+6. Set up / update the database, import the heritage data, and create the admin account:
+   npm run db:setup
+   This is one command; you do not need to open pgAdmin or run SQL manually.
+7. Start the website:
+   npm start
+8. Open:
+   http://localhost:3000
+
+MAP AND PROFILE PHOTO
+- The map uses CARTO raster tiles with the India state boundary overlay.
+- Uploaded profile photos are stored in the project's uploads folder and served from /uploads.
+- Upload limit is 5 MB. Supported types: JPG, JPEG, PNG, WEBP and GIF.
+- After updating, refresh the browser with Ctrl + Shift + R.
+
+IF LOGIN DOES NOT WORK
+- Check that DATABASE_URL points to the database where db:setup was run.
+- Check PostgreSQL is running and the port/password are correct.
+- The admin account is created/updated from ADMIN_EMAIL and ADMIN_PASSWORD in .env by npm run db:setup.
+- Existing normal user accounts are preserved; use their registered password.
+
+VALIDATION
+- JavaScript files passed Node syntax checks.
+- package.json and data.json passed JSON parsing checks.
+- Database execution still depends on the PostgreSQL connection details in your local .env.

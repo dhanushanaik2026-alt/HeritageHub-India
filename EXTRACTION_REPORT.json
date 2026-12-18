@@ -1,0 +1,98 @@
+{
+  "source_pdfs": [
+    {
+      "name": "memb 4 heritage (1).pdf",
+      "pages": 269
+    },
+    {
+      "name": "HeritageHub_Nagaland_Page220_Ugadi_Fixed.pdf",
+      "pages": 294
+    },
+    {
+      "name": "HeritageHub_India_Himachal_Pradesh_Complete_Cleaned.pdf",
+      "pages": 289
+    },
+    {
+      "name": "HeritageHub_Images_Final_Fixed.pdf",
+      "pages": 287
+    }
+  ],
+  "total_pages": 1139,
+  "states": [
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "record_count": 1111,
+  "unique_extracted_images": 3840,
+  "category_counts": {
+    "Heritage & Monuments": 217,
+    "Festivals": 170,
+    "Dance, Music & Performing Arts": 239,
+    "Traditional Food": 218,
+    "Traditional Clothing & Textiles": 112,
+    "Arts, Crafts & Living Traditions": 155
+  },
+  "state_record_counts": {
+    "Telangana": 36,
+    "Uttarakhand": 41,
+    "Jharkhand": 36,
+    "Manipur": 37,
+    "Mizoram": 36,
+    "Sikkim": 37,
+    "Tripura": 39,
+    "Tamil Nadu": 41,
+    "Maharashtra": 41,
+    "Bihar": 41,
+    "Meghalaya": 41,
+    "Haryana": 41,
+    "Andhra Pradesh": 41,
+    "Nagaland": 41,
+    "Karnataka": 40,
+    "Rajasthan": 41,
+    "West Bengal": 41,
+    "Assam": 40,
+    "Madhya Pradesh": 40,
+    "Goa": 40,
+    "Himachal Pradesh": 40,
+    "Kerala": 40,
+    "Uttar Pradesh": 40,
+    "Odisha": 40,
+    "Arunachal Pradesh": 40,
+    "Chhattisgarh": 40,
+    "Gujarat": 40,
+    "Punjab": 40
+  },
+  "note": "Records are page-level source entries parsed from the PDFs. Check flagged/ambiguous titles and photo matching before public production.",
+  "content_update": {
+    "description": "All labeled information fields from each record’s original PDF page are now included in the website details.",
+    "records_with_source_fields": 2222,
+    "fields_included": "All labeled fields found on source pages, including Location, Description, Why include it, Season/Timing, What it is, Cultural value, Region/Community, Performance elements, Region/context, Cultural link, Significance and Cultural significance.",
+    "photos_and_layout_changed": false
+  }
+}
